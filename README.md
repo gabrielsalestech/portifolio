@@ -38,15 +38,7 @@ Sou Luciano Gabriel Sales, estudante de Ciência da Computação na CESAR School
 ```
 
 ## Como rodar
-
-Abra o `index.html` no navegador, ou sirva a pasta:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois acesse http://localhost:8000.
-
+ta online no link : https://euphonious-nasturtium-cca9a8.netlify.app
 ## Publicação
 
 GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / `(root)`**.
